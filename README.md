@@ -9,26 +9,32 @@ Building developer tools, educational resources, and original games through **Te
 
 My work focuses on making advanced creative and engineering workflows more accessible to indie developers. I release many of my tools, examples, and selected game projects as open source, use them in real games and prototypes, and share what I learn through tutorials and technical demonstrations.
 
-**Currently building:** interactive audio and music technology for the [Godot Engine](https://godotengine.org/) — a full stack from low-level plugin hosting up through playable instruments and dynamic music systems.
+**Currently building:** interactive audio and music technology for the [Godot Engine](https://godotengine.org/), covering a full stack from low-level plugin hosting up through playable instruments and dynamic music systems.
 
 ---
 
-## Godot Audio Tools
+## Audio Tools
 
 ### [godot-csound](https://github.com/nonameentername/godot-csound)
 A Godot GDExtension that integrates [Csound](https://csound.com/) with Godot for real-time synthesis, procedural audio, dynamic music, effects, and other interactive audio systems. Supports desktop, mobile, and web platforms.
 
+### [csound-distrho](https://github.com/nonameentername/csound-distrho)
+A framework for building self-contained LV2 and VST3 Csound audio plugins using the DISTRHO Plugin Framework and a Web UI, with cross-platform templates for Linux, Windows, and macOS.
+
+### [godot-csound-distrho](https://github.com/nonameentername/godot-csound-distrho)
+A Godot addon for [csound-distrho](https://github.com/nonameentername/csound-distrho) that lets you export self-contained LV2 and VST3 Csound audio plugins with Godot Web UIs straight from the Godot Editor, no C++ plugin dev environment required.
+
 ### [godot-lv2-host](https://github.com/nonameentername/godot-lv2-host)
-A Godot GDExtension for hosting LV2 audio plugins inside Godot projects — bringing existing open-source instruments and effects into games, interactive applications, and Godot-based music tools.
+A Godot GDExtension for hosting LV2 audio plugins inside Godot projects, bringing existing open-source instruments and effects into games, interactive applications, and Godot-based music tools.
 
 ### [godot-vst3-host](https://github.com/nonameentername/godot-vst3-host)
 A Godot GDExtension for hosting VST3 audio plugins inside Godot.
 
 ### [godot-distrho](https://github.com/nonameentername/godot-distrho)
-A framework for building audio plugins with Godot using the DISTRHO Plugin Framework — create audio plugins and their interfaces using familiar Godot workflows, no C++ plugin dev environment required.
+A framework for building audio plugins with Godot using the DISTRHO Plugin Framework, allowing you to create audio plugins and their interfaces using familiar Godot workflows without a C++ plugin dev environment.
 
 ### [godot-synths](https://github.com/nonameentername/godot-synths)
-A collection of open-source Csound synthesizers and interfaces built with Godot — usable as examples, standalone musical tools, or building blocks for interactive games.
+A collection of open-source Csound synthesizers and interfaces built with Godot, usable as examples, standalone musical tools, or building blocks for interactive games.
 
 ### [godot-interactive-audio](https://github.com/nonameentername/godot-interactive-audio)
 A playable demonstration of dynamic music and interactive audio in Godot. Music and effects respond to player movement, location, environmental changes, and gameplay events using Csound, LV2, and VST3 integration.
@@ -37,7 +43,7 @@ A playable demonstration of dynamic music and interactive audio in Godot. Music 
 
 ## Games and Open-Source Projects
 
-I create original games as independent creative projects and as practical environments for testing the tools I develop. Some games and prototypes — particularly game-jam entries, experiments, educational examples, and older projects — are released as open source.
+I create original games as independent creative projects and as practical environments for testing the tools I develop. Some games and prototypes (particularly game-jam entries, experiments, educational examples, and older projects) are released as open source.
 
 ### [Quetzalcoatl](https://github.com/nonameentername/quetzalcoatl) 🏆 Crowd Favorite, VelociCode 2026
 An open-source puzzle-adventure game featuring dynamic music powered by Csound.
@@ -57,7 +63,7 @@ An open-source puzzle-adventure game featuring dynamic music powered by Csound.
 
 ## IndieGameDev.org
 
-[IndieGameDev.org](https://github.com/nonameentername/indiegamedev.org) is an open-source, community-oriented resource for indie game developers — news, articles, tutorials, and project showcases, with a place for developers to contribute and share what they're building.
+[IndieGameDev.org](https://github.com/nonameentername/indiegamedev.org) is an open-source, community-oriented resource for indie game developers featuring news, articles, tutorials, and project showcases, with a place for developers to contribute and share what they're building.
 
 ---
 
