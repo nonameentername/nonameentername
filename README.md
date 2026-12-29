@@ -19,16 +19,25 @@ My work focuses on making advanced creative and engineering workflows more acces
 A Godot GDExtension that integrates [Csound](https://csound.com/) with Godot for real-time synthesis, procedural audio, dynamic music, effects, and other interactive audio systems. Supports desktop, mobile, and web platforms.
 
 ### [csound-distrho](https://github.com/nonameentername/csound-distrho)
-A framework for building self-contained LV2 and VST3 Csound audio plugins using the DISTRHO Plugin Framework and a Web UI, with cross-platform templates for Linux, Windows, and macOS.
+A framework for building self-contained LV2, VST3, CLAP, and AU Csound audio plugins using the DISTRHO Plugin Framework and a Web UI, with cross-platform templates for Linux, Windows, and macOS.
 
 ### [godot-csound-distrho](https://github.com/nonameentername/godot-csound-distrho)
-A Godot addon for [csound-distrho](https://github.com/nonameentername/csound-distrho) that lets you export self-contained LV2 and VST3 Csound audio plugins with Godot Web UIs straight from the Godot Editor, no C++ plugin dev environment required.
+A Godot addon for [csound-distrho](https://github.com/nonameentername/csound-distrho) that lets you export self-contained LV2, VST3, CLAP, and AU Csound audio plugins with Godot Web UIs straight from the Godot Editor, no C++ plugin dev environment required.
+
+### [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host)
+A modular audio plugin host GDExtension and standalone CLI for Godot, built on a shared C ABI backend architecture with portable plugin paths, native editor UI windows (Linux, Windows, and macOS), and plugin state persistence.
 
 ### [godot-lv2-host](https://github.com/nonameentername/godot-lv2-host)
-A Godot GDExtension for hosting LV2 audio plugins inside Godot projects, bringing existing open-source instruments and effects into games, interactive applications, and Godot-based music tools.
+An LV2 backend for [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host) for hosting LV2 instruments and effects inside Godot projects, with native editor UIs and state save/restore.
 
 ### [godot-vst3-host](https://github.com/nonameentername/godot-vst3-host)
-A Godot GDExtension for hosting VST3 audio plugins inside Godot.
+A VST3 backend for [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host) for hosting VST3 instruments and effects inside Godot, with native editor UIs and state save/restore.
+
+### [godot-clap-host](https://github.com/nonameentername/godot-clap-host)
+A CLAP backend for [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host) for hosting CLAP instruments and effects inside Godot, with native editor UIs and state save/restore.
+
+### [godot-au-host](https://github.com/nonameentername/godot-au-host)
+An Audio Unit (AU) backend for [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host) for hosting macOS Audio Unit instruments and effects inside Godot, with native Cocoa editor UIs and state save/restore.
 
 ### [godot-distrho](https://github.com/nonameentername/godot-distrho)
 A framework for building audio plugins with Godot using the DISTRHO Plugin Framework, allowing you to create audio plugins and their interfaces using familiar Godot workflows without a C++ plugin dev environment.
